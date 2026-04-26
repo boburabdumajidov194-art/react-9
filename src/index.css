@@ -1,0 +1,27 @@
+.green{
+    width: 200px;
+    height: 50px;
+    border-radius: 15px;
+    background-color: green;
+    color: white;
+    margin-left: 300px;
+    margin-top: 300px;
+}
+.blue{
+    width: 200px;
+    height: 50px;
+    border-radius: 15px;
+    background-color: blue;
+    color: white;
+    margin-left: 300px;
+    margin-top: 300px;
+}
+.red{
+    width: 200px;
+    height: 50px;
+    border-radius: 15px;
+    background-color: red;
+    color: white;
+    margin-left: 300px;
+    margin-top: 300px;
+}
